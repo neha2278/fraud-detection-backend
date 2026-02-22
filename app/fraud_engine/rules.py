@@ -1,0 +1,1 @@
+SCAM_KEYWORDS = ["urgent", "blocked", "verify", "click"]
